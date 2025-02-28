@@ -1,43 +1,72 @@
 ## CTF estimation
 * I/O:
-micrograph.star
-No
-No
-Astigmastist(A)- 100
+>micrograph.star
+
+>No
+
+>No
+
+>Astigmastist(A)- 100
+
 * CTFFIND-4.1
-executable location
-No
-Yes (negative stain, astigmatism and phase shift difficult to fit with high contrast data)
+>executable location
+
+>No
+
+>Yes (negative stain, astigmatism and phase shift difficult to fit with high contrast data)
+> running with the 'No' here gives poor CTF estimate
+
 * Running: 
-MPI- 4
-No
+>MPI- 4
+
+>No
 
 ## Topaz trained particle picking
 * I/O: 
-../micrograph.star (from import job)
-2.4
-No
-No
-Yes
+
+>../micrograph.star (from import job)
+
+>2.4
+
+>No
+
+>No
+
+>Yes
+
 * Topaz:
-relion_python_topaz
-400
-No
-Topaz picking - Yes
-Trained topaz model: ../topaz model_epoch10.sav
-No
+>relion_python_topaz
+
+>400
+
+>No
+
+>Topaz picking - Yes
+
+>Trained topaz model: ../topaz model_epoch10.sav
+
+>No
 * autopicking:
-0.05
-400
-1.1
--999
-Yes
-No
-0
-No (using cpu)
+>0.05
+
+>400
+
+>1.1
+
+>-999
+
+>Yes
+
+>No
+
+>0
+
+>No (using cpu)
+
 * Running:
-4 MPI procs
-No
+>4 MPI procs
+
+>No
 
 [run time 17.4min]
 ![image](https://github.com/user-attachments/assets/bfa3d0e3-053b-4a17-a15e-d0550c07afb8)
