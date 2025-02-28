@@ -1,3 +1,16 @@
+## CTF estimation
+* I/O:
+micrograph.star
+No
+No
+Astigmastist(A)- 100
+* CTFFIND-4.1
+executable location
+No
+Yes (negative stain, astigmatism and phase shift difficult to fit with high contrast data)
+* Running: 
+MPI- 4
+No
 
 ## Topaz trained particle picking
 * I/O: 
